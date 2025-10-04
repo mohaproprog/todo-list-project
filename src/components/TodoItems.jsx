@@ -35,6 +35,8 @@ const TodoItems = ({no,text,display,setTodo}) => {
             item.no !== no
 
         ))
+
+        // passing to set
         setTodo(dataFilter)
 
 
