@@ -1,0 +1,29 @@
+.todoItem{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.itemHeader{
+    display: flex;
+    align-items: center;
+    margin: 10px;
+    cursor: pointer;
+    
+}
+
+.itemHeader img{
+    width: 30px;
+    margin-right: 10px;
+}
+
+.cross{
+    width: 5px;
+    height:5px;
+    margin: 10px;
+}
+
+.line-through{
+    text-decoration: line-through;
+}
